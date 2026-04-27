@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Aman kumar",
+    "skills": ["C++", "STL", "Multithreading", "Linux"],
+    "experience": 3,
+    "location": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Priyanka Sharma",
+    "skills": ["Python", "Django", "SQL", "REST APIs"],
+    "experience": 1,
+    "location": "Bangalore"
+  },
+  {
+    "id": 3,
+    "name": "Utkarsh Pal",
+    "skills": ["C++", "OOP", "Data Structures"],
+    "experience": 2,
+    "location": "Lucknow"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Rani",
+    "skills": ["Java", "Spring Boot", "Microservices"],
+    "experience": 4,
+    "location": "Noida"
+  },
+  {
+    "id": 5,
+    "name": "Arjun Singh",
+    "skills": ["C++", "STL", "Algorithms", "Multithreading"],
+    "experience": 2,
+    "location": "Hyderabad"
+  }
+]
